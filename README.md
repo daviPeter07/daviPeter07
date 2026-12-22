@@ -1,35 +1,27 @@
 # Olá, eu sou o [Davi Peterson](https://davi-peterson.vercel.app/pt)
 
-Desenvolvedor de software e fundador da [SyncForge](https://syncforge-business.vercel.app/). Construo aplicações web e produtos digitais de ponta a ponta, com **Next.js** e **Angular** no frontend e **NestJS** e **Go** no backend, em projetos próprios e em soluções para empresas.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/davipeterson/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://davi-peterson.vercel.app)
-[![SyncForge](https://img.shields.io/badge/SyncForge-111827?style=for-the-badge\&logo=vercel\&logoColor=white)](https://syncforge-business.vercel.app/)
+Desenvolvedor de software e fundador da [SyncForge](https://syncforge-business.vercel.app/). Construo aplicações web e produtos digitais de ponta a ponta, com **Next.js** e **Angular** no frontend e **NestJS**, **Go** e **Java** no backend, em projetos próprios e em soluções para empresas.
 
 <p align="center">
-  <img src="./assets/megabrain-junior.svg" width="420" alt="MegaBrain Junior, mascote do Claude animado" title="MegaBrain Junior" />
+  <a href="https://www.linkedin.com/in/davipeterson/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://davi-peterson.vercel.app"><img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://syncforge-business.vercel.app/"><img src="https://img.shields.io/badge/SyncForge-1E3A8A?style=for-the-badge&logo=vercel&logoColor=white" alt="SyncForge" /></a>
+  <a href="mailto:davipetersondev173@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
 ## Tecnologias
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="860" alt="Next.js e Angular no frontend, NestJS e Go no backend" />
+  <img src="./assets/tech-stack.svg" width="860" alt="Cartão no estilo neofetch: o mascote do Claude em caracteres ao lado de davi@syncforge, com a stack Next.js, Angular, NestJS, Go e Java" />
 </p>
 
 ## Sobre mim
 
-Trabalho em todas as camadas de uma aplicação: da interface e da experiência do usuário até APIs, banco de dados, cache, filas, integrações e processamento assíncrono.
+**Ponta a ponta.** Trabalho em todas as camadas de uma aplicação: da interface e da experiência do usuário até APIs, banco de dados, cache, filas, integrações e processamento assíncrono.
 
-Já atuei como líder técnico no frontend e no backend. Nesse papel, faço code review, participo das decisões de arquitetura, defino padrões de código, organizo as demandas e dou suporte aos desenvolvedores durante a entrega.
+**Liderança técnica.** Já atuei como líder técnico no frontend e no backend. Nesse papel, faço code review, participo das decisões de arquitetura, defino padrões de código, organizo as demandas e dou suporte aos desenvolvedores durante a entrega.
 
-Hoje estou me aprofundando em arquitetura de software, estudando DDD, monólitos modulares, microsserviços e arquitetura orientada a eventos.
-
-## Contato
-
-* E-mail: **[davipetersondev173@gmail.com](mailto:davipetersondev173@gmail.com)**
-* LinkedIn: [linkedin.com/in/davipeterson](https://www.linkedin.com/in/davipeterson/)
-* Portfólio: [davi-peterson.vercel.app](https://davi-peterson.vercel.app)
-* SyncForge: [syncforge-business.vercel.app](https://syncforge-business.vercel.app/)
+**Arquitetura.** Desenvolvo sistemas aplicando DDD, monólitos modulares, microsserviços e arquitetura orientada a eventos.
 
 ## Estatísticas
 
@@ -56,9 +48,9 @@ Hoje estou me aprofundando em arquitetura de software, estudando DDD, monólitos
 
 ---
 
-<div align="center">
-  <img
-    src="https://github.com/daviPeter07/daviPeter07/blob/output/github-snake-dark.svg"
-    alt="Contribuições no GitHub"
-  >
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daviPeter07/daviPeter07/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/daviPeter07/daviPeter07/output/github-snake.svg" alt="Contribuições no GitHub">
+  </picture>
+</p>
